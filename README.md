@@ -17,6 +17,3 @@
         }
         
    然后运行命令 `composer install` 安装依赖。
-   
-## 后言
-欢迎访问我的个人主页 https://www.fazi.me/
