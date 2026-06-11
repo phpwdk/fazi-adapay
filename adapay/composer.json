@@ -1,0 +1,32 @@
+{
+	"name": "fazi/adapay",
+	"description": "AdaPaySdk(汇付天下SDK)",
+	"keywords": [
+		"thinkphp",
+		"oss"
+	],
+	"authors": [
+		{
+			"name": "发仔",
+			"homepage": "https://www.fazi.me",
+			"email": "i@fazi.me"
+		}
+	],
+	"license": "MIT",
+	"require": {
+		"php": ">=7.4.0",
+		"ext-curl": "*"
+	},
+	"autoload": {
+		"psr-4": {
+			"fazi\\AdaPay\\": "src/"
+		}
+	},
+	"extra": {
+		"think": {
+			"services": [
+				"Fazi\\AdaPay\\Service"
+			]
+		}
+	}
+}
