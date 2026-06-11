@@ -1,17 +1,11 @@
 {
-	"name": "fazi/adapay",
+	"name": "phpwdk/fazi-adapay",
 	"description": "AdaPaySdk(汇付天下SDK)",
 	"keywords": [
 		"thinkphp",
 		"oss"
 	],
-	"authors": [
-		{
-			"name": "发仔",
-			"homepage": "https://www.fazi.me",
-			"email": "i@fazi.me"
-		}
-	],
+	"authors": [],
 	"license": "MIT",
 	"require": {
 		"php": ">=7.4.0",
